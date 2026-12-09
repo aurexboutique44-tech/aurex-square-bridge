@@ -1,0 +1,2 @@
+# Sin dependencias: el servicio usa solo la libreria estandar de Python 3.
+# Este archivo existe para que el build de Render sea un no-op limpio.

@@ -1,0 +1,19 @@
+# Blueprint de Render (opcional): si el paquete se sube como repo, Render
+# crea el servicio con estos ajustes. SQUARE_ACCESS_TOKEN queda con
+# sync: false a proposito: Render lo pide al crear el servicio y SOLO el
+# propietario lo pega (es el Production Access Token de Square).
+services:
+  - type: web
+    name: aurex-square-cart
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 square_cart_service.py --serve
+    healthCheckPath: /health
+    envVars:
+      - key: SQUARE_ACCESS_TOKEN
+        sync: false
+      - key: SQUARE_LOCATION_ID
+        value: LVXR1AS1Y552X
+      - key: PYTHON_VERSION
+        value: 3.12.3

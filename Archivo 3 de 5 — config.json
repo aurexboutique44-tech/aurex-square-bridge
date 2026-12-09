@@ -1,0 +1,7 @@
+{
+  "_comment": "Valores publicos (no secretos). El token de produccion NUNCA va aqui: vive en la boveda segura como conector custom.square-api.",
+  "application_id": "sq0idp-2rs9FUv17_ilUdOeG672RA",
+  "endpoint_secret": null,
+  "location_id": "LVXR1AS1Y552X",
+  "square_version": "2026-09-16"
+}

@@ -2,143 +2,381 @@
  "currency": "CAD",
  "products": [
   {
-   "name": "Tuque brodée 3D Puff — AUREX",
-   "price_cad": 30.0
+   "name": "Hoodie zippé GUARDIÁN",
+   "sizes_cad": {
+    "2XS": 95.99,
+    "XS": 95.99,
+    "S": 95.99,
+    "M": 95.99,
+    "L": 95.99,
+    "XL": 95.99,
+    "2XL": 98.99,
+    "3XL": 101.99,
+    "4XL": 104.99,
+    "5XL": 107.99,
+    "6XL": 110.99
+   }
   },
   {
-   "max_cad": 39.99,
-   "min_cad": 37.99,
-   "name": "Débardeur all-over ONI"
+   "name": "T-shirt oversize ALAS",
+   "sizes_cad": {
+    "2XS": 51.99,
+    "XS": 51.99,
+    "S": 51.99,
+    "M": 51.99,
+    "L": 51.99,
+    "XL": 51.99,
+    "2XL": 54.99,
+    "3XL": 57.99,
+    "4XL": 61.99,
+    "5XL": 64.99,
+    "6XL": 67.99
+   }
   },
   {
-   "max_cad": 80.99,
-   "min_cad": 64.99,
-   "name": "Pantalon coton GUARDIÁN"
+   "name": "Pantalon coton GUARDIÁN",
+   "sizes_cad": {
+    "2XS": 64.99,
+    "XS": 64.99,
+    "S": 64.99,
+    "M": 64.99,
+    "L": 64.99,
+    "XL": 64.99,
+    "2XL": 67.99,
+    "3XL": 70.99,
+    "4XL": 74.99,
+    "5XL": 77.99,
+    "6XL": 80.99
+   }
   },
   {
-   "max_cad": 67.99,
-   "min_cad": 51.99,
-   "name": "T-shirt oversize ALAS"
+   "name": "Hoodie MÁSCARAS",
+   "sizes_cad": {
+    "XS": 90.99,
+    "S": 90.99,
+    "M": 90.99,
+    "L": 90.99,
+    "XL": 90.99,
+    "2XL": 93.99,
+    "3XL": 97.99
+   }
   },
   {
-   "max_cad": 77.99,
-   "min_cad": 61.99,
-   "name": "T-shirt de compression ENFRENTADOS"
+   "name": "T-shirt de compression ENFRENTADOS",
+   "sizes_cad": {
+    "2XS": 61.99,
+    "XS": 61.99,
+    "S": 61.99,
+    "M": 61.99,
+    "L": 61.99,
+    "XL": 61.99,
+    "2XL": 64.99,
+    "3XL": 67.99,
+    "4XL": 70.99,
+    "5XL": 73.99,
+    "6XL": 77.99
+   }
   },
   {
-   "max_cad": 80.99,
-   "min_cad": 64.99,
-   "name": "T-shirt de compression MAPLE D'ACIER"
-  },
-  {
-   "max_cad": 87.99,
-   "min_cad": 71.99,
-   "name": "Jersey MALANDROS"
-  },
-  {
-   "name": "Sac de sport ONI",
-   "price_cad": 104.99
-  },
-  {
-   "max_cad": 97.99,
-   "min_cad": 90.99,
-   "name": "Hoodie MÁSCARAS"
-  },
-  {
-   "max_cad": 61.99,
-   "min_cad": 58.99,
-   "name": "Top sport rembourré AUREX"
-  },
-  {
-   "max_cad": 92.99,
-   "min_cad": 75.99,
-   "name": "Jogger COLISEO"
-  },
-  {
-   "max_cad": 110.99,
-   "min_cad": 95.99,
-   "name": "Hoodie zippé GUARDIÁN"
-  },
-  {
-   "max_cad": 110.99,
-   "min_cad": 95.99,
-   "name": "Hoodie zippé REINE DE LA TEMPÊTE"
-  },
-  {
-   "max_cad": 80.99,
-   "min_cad": 64.99,
-   "name": "Pantalon coton REINE DE LA TEMPÊTE"
-  },
-  {
-   "max_cad": 93.99,
-   "min_cad": 76.99,
-   "name": "Jogger REINE"
-  },
-  {
-   "max_cad": 93.99,
-   "min_cad": 76.99,
-   "name": "Jogger MALANDROS"
-  },
-  {
-   "name": "Chaussures toile AUREX",
-   "price_cad": 82.99
-  },
-  {
-   "max_cad": 75.99,
-   "min_cad": 60.99,
-   "name": "Legging évasé"
-  },
-  {
-   "max_cad": 75.99,
-   "min_cad": 60.99,
-   "name": "Legging évasé TITAN"
-  },
-  {
-   "name": "Short de yoga",
-   "price_cad": 48.99
-  },
-  {
-   "max_cad": 59.99,
-   "min_cad": 53.99,
-   "name": "Short biker"
-  },
-  {
-   "name": "Legging taille haute",
-   "price_cad": 50.99
-  },
-  {
-   "name": "Casquette classique brodée AUREX",
-   "price_cad": 42.99
-  },
-  {
-   "max_cad": 87.99,
-   "min_cad": 71.99,
-   "name": "Jersey boxy CLOWNS VOYOUS — Né pour gagner"
-  },
-  {
-   "max_cad": 87.99,
-   "min_cad": 71.99,
-   "name": "Jersey ŌZARU"
-  },
-  {
-   "max_cad": 87.99,
-   "min_cad": 71.99,
-   "name": "Jersey CLOWNS VOYOUS — Sueur et larmes"
+   "name": "T-shirt de compression MAPLE D'ACIER",
+   "sizes_cad": {
+    "2XS": 64.99,
+    "XS": 64.99,
+    "S": 64.99,
+    "M": 64.99,
+    "L": 64.99,
+    "XL": 64.99,
+    "2XL": 67.99,
+    "3XL": 71.99,
+    "4XL": 74.99,
+    "5XL": 77.99,
+    "6XL": 80.99
+   }
   },
   {
    "name": "Pantalon coton CLOWNS VOYOUS 13",
    "sizes_cad": {
-    "2XL": 67.99,
     "2XS": 64.99,
+    "XS": 64.99,
+    "S": 64.99,
+    "M": 64.99,
+    "L": 64.99,
+    "XL": 64.99,
+    "2XL": 67.99,
     "3XL": 70.99,
     "4XL": 73.99,
     "5XL": 76.99,
-    "6XL": 79.99,
-    "L": 64.99,
-    "M": 64.99,
+    "6XL": 79.99
+   }
+  },
+  {
+   "name": "Jersey MALANDROS",
+   "sizes_cad": {
+    "2XS": 71.99,
+    "XS": 71.99,
+    "S": 71.99,
+    "M": 71.99,
+    "L": 71.99,
+    "XL": 71.99,
+    "2XL": 74.99,
+    "3XL": 78.99,
+    "4XL": 81.99,
+    "5XL": 84.99,
+    "6XL": 87.99
+   }
+  },
+  {
+   "name": "Jersey boxy CLOWNS VOYOUS — Né pour gagner",
+   "sizes_cad": {
+    "2XS": 71.99,
+    "XS": 71.99,
+    "S": 71.99,
+    "M": 71.99,
+    "L": 71.99,
+    "XL": 71.99,
+    "2XL": 75.99,
+    "3XL": 78.99,
+    "4XL": 81.99,
+    "5XL": 84.99,
+    "6XL": 87.99
+   }
+  },
+  {
+   "name": "Jersey ŌZARU",
+   "sizes_cad": {
+    "2XS": 71.99,
+    "XS": 71.99,
+    "S": 71.99,
+    "M": 71.99,
+    "L": 71.99,
+    "XL": 71.99,
+    "2XL": 74.99,
+    "3XL": 78.99,
+    "4XL": 81.99,
+    "5XL": 84.99,
+    "6XL": 87.99
+   }
+  },
+  {
+   "name": "Jersey CLOWNS VOYOUS — Sueur et larmes",
+   "sizes_cad": {
+    "2XS": 71.99,
+    "XS": 71.99,
+    "S": 71.99,
+    "M": 71.99,
+    "L": 71.99,
+    "XL": 71.99,
+    "2XL": 74.99,
+    "3XL": 78.99,
+    "4XL": 81.99,
+    "5XL": 84.99,
+    "6XL": 87.99
+   }
+  },
+  {
+   "name": "Débardeur all-over ONI",
+   "sizes_cad": {
+    "XS": 37.99,
+    "S": 37.99,
+    "M": 37.99,
+    "L": 37.99,
+    "XL": 37.99,
+    "2XL": 39.99
+   }
+  },
+  {
+   "name": "Hoodie zippé REINE DE LA TEMPÊTE",
+   "sizes_cad": {
+    "2XS": 95.99,
+    "XS": 95.99,
+    "S": 95.99,
+    "M": 95.99,
+    "L": 95.99,
+    "XL": 95.99,
+    "2XL": 98.99,
+    "3XL": 101.99,
+    "4XL": 104.99,
+    "5XL": 107.99,
+    "6XL": 110.99
+   }
+  },
+  {
+   "name": "Pantalon coton REINE DE LA TEMPÊTE",
+   "sizes_cad": {
+    "2XS": 64.99,
+    "XS": 64.99,
     "S": 64.99,
+    "M": 64.99,
+    "L": 64.99,
     "XL": 64.99,
-    "XS": 64.99
+    "2XL": 67.99,
+    "3XL": 70.99,
+    "4XL": 74.99,
+    "5XL": 77.99,
+    "6XL": 80.99
+   }
+  },
+  {
+   "name": "Jogger REINE",
+   "sizes_cad": {
+    "2XS": 76.99,
+    "XS": 77.99,
+    "S": 77.99,
+    "M": 77.99,
+    "L": 77.99,
+    "XL": 77.99,
+    "2XL": 80.99,
+    "3XL": 84.99,
+    "4XL": 87.99,
+    "5XL": 90.99,
+    "6XL": 93.99
+   }
+  },
+  {
+   "name": "Jogger MALANDROS",
+   "sizes_cad": {
+    "2XS": 76.99,
+    "XS": 77.99,
+    "S": 77.99,
+    "M": 77.99,
+    "L": 77.99,
+    "XL": 77.99,
+    "2XL": 80.99,
+    "3XL": 84.99,
+    "4XL": 87.99,
+    "5XL": 90.99,
+    "6XL": 93.99
+   }
+  },
+  {
+   "name": "Jogger COLISEO",
+   "sizes_cad": {
+    "2XS": 75.99,
+    "XS": 77.99,
+    "S": 77.99,
+    "M": 77.99,
+    "L": 77.99,
+    "XL": 77.99,
+    "2XL": 80.99,
+    "3XL": 83.99,
+    "4XL": 86.99,
+    "5XL": 89.99,
+    "6XL": 92.99
+   }
+  },
+  {
+   "name": "Top sport rembourré AUREX",
+   "sizes_cad": {
+    "XS": 58.99,
+    "S": 58.99,
+    "M": 58.99,
+    "L": 58.99,
+    "XL": 58.99,
+    "2XL": 61.99
+   }
+  },
+  {
+   "name": "Legging évasé",
+   "sizes_cad": {
+    "2XS": 60.99,
+    "XS": 60.99,
+    "S": 60.99,
+    "M": 60.99,
+    "L": 60.99,
+    "XL": 60.99,
+    "2XL": 63.99,
+    "3XL": 66.99,
+    "4XL": 69.99,
+    "5XL": 72.99,
+    "6XL": 75.99
+   }
+  },
+  {
+   "name": "Legging évasé TITAN",
+   "sizes_cad": {
+    "2XS": 60.99,
+    "XS": 60.99,
+    "S": 60.99,
+    "M": 60.99,
+    "L": 60.99,
+    "XL": 60.99,
+    "2XL": 63.99,
+    "3XL": 66.99,
+    "4XL": 69.99,
+    "5XL": 72.99,
+    "6XL": 75.99
+   }
+  },
+  {
+   "name": "Legging taille haute",
+   "sizes_cad": {
+    "XS": 50.99,
+    "S": 50.99,
+    "M": 50.99,
+    "L": 50.99,
+    "XL": 50.99
+   }
+  },
+  {
+   "name": "Short biker",
+   "sizes_cad": {
+    "XS": 53.99,
+    "S": 53.99,
+    "M": 53.99,
+    "L": 53.99,
+    "XL": 53.99,
+    "2X": 56.99,
+    "3X": 59.99
+   }
+  },
+  {
+   "name": "Short de yoga",
+   "sizes_cad": {
+    "XS": 48.99,
+    "S": 48.99,
+    "M": 48.99,
+    "L": 48.99,
+    "XL": 48.99
+   }
+  },
+  {
+   "name": "Tuque brodée 3D Puff — AUREX",
+   "sizes_cad": {
+    "Unique": 30.0
+   }
+  },
+  {
+   "name": "Casquette classique brodée AUREX",
+   "sizes_cad": {
+    "Unique": 42.99
+   }
+  },
+  {
+   "name": "Chaussures toile AUREX",
+   "sizes_cad": {
+    "US 5": 82.99,
+    "US 5.5": 82.99,
+    "US 6": 82.99,
+    "US 6.5": 82.99,
+    "US 7": 82.99,
+    "US 7.5": 82.99,
+    "US 8": 82.99,
+    "US 8.5": 82.99,
+    "US 9": 82.99,
+    "US 9.5": 82.99,
+    "US 10": 82.99,
+    "US 10.5": 82.99,
+    "US 11": 82.99,
+    "US 11.5": 82.99,
+    "US 12": 82.99,
+    "US 12.5": 82.99,
+    "US 13": 82.99
+   }
+  },
+  {
+   "name": "Sac de sport ONI",
+   "sizes_cad": {
+    "Unique": 104.99
    }
   },
   {
@@ -162,5 +400,5 @@
   }
  ],
  "shipping_fee_cad": 15.0,
- "source": "~/workspace/aurex-etsy/square-links.md (actualizado 2026-12-08, escalera CLOWNS VOYOUS 13 verificada 2026-12-09)"
+ "source": "Web v2 PRODUCTS (pagina-web-aurex-boutique-v2.html) escaleras exactas por talla, 2026-12-11; alias heredados del catalogo anterior"
 }
